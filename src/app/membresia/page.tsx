@@ -47,7 +47,7 @@ export default function LumayoCardPage() {
         <LumayoCard />
         <WaveDivider from="bg-surface" to="var(--color-surface-inverse)" />
         <BookingSection number="01" />
-        <WaveDivider from="bg-surface-inverse" to="var(--color-surface-deep)" flip />
+        <WaveDivider from="bg-surface-inverse" to="var(--color-surface-footer)" flip />
       </main>
       <Footer />
       <MobileCtaBar />

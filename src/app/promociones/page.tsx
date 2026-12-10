@@ -50,7 +50,7 @@ export default function PromocionesPage() {
         <PromoSteps />
         <PromoConditions />
         <PromoClosing />
-        <WaveDivider from="bg-bg" to="var(--color-surface-accent)" />
+        <WaveDivider from="bg-bg" to="var(--color-surface-brand)" />
         <BookingSection number="05" tone="aqua" />
       </main>
       <Footer />

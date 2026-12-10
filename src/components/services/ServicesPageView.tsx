@@ -61,7 +61,7 @@ export function ServicesPageView({ title, emphasis, description, crumbs, activeC
         <Testimonials number="01" flatBottom />
         <WaveDivider from={hasTestimonials ? "bg-surface" : "bg-white"} to="var(--color-surface-inverse)" />
         <BookingSection number={hasTestimonials ? "02" : "01"} />
-        <WaveDivider from="bg-surface-inverse" to="var(--color-surface-deep)" flip />
+        <WaveDivider from="bg-surface-inverse" to="var(--color-surface-footer)" flip />
       </main>
       <Footer />
       <MobileCtaBar />

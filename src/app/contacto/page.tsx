@@ -43,7 +43,7 @@ export default function ContactoPage() {
         />
         <ContactInfo />
         <ContactFormSection />
-        <WaveDivider from="bg-surface" to="var(--color-surface-deep)" flip />
+        <WaveDivider from="bg-surface" to="var(--color-surface-footer)" flip />
       </main>
       <Footer />
       <MobileCtaBar />

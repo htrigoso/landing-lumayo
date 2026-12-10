@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Montserrat } from "next/font/google";
+import { Poppins } from "next/font/google";
 import { AppRouterCacheProvider } from "@mui/material-nextjs/v16-appRouter";
 import { GoogleTagManagerNoscript, GoogleTagManagerScripts } from "@/components/analytics/GoogleTagManager";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -8,9 +8,10 @@ import { clinicJsonLd, websiteJsonLd } from "@/lib/seo/jsonld";
 import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
-// Brand manual: Montserrat only (variable font covers the 400 / 500 / 800 weights it specifies).
-const montserrat = Montserrat({
-  variable: "--font-montserrat",
+// Brand Book 2026 V2: Poppins only (400 body, 500 subtitles/labels/CTAs, 800 headings).
+const poppins = Poppins({
+  variable: "--font-poppins",
+  weight: ["400", "500", "600", "800"],
   subsets: ["latin"],
   display: "swap",
 });
@@ -62,7 +63,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#2364c2",
+  themeColor: "#00A3D6",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -75,7 +76,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="es"
       data-scroll-behavior="smooth"
-      className={`${montserrat.variable} antialiased`}
+      className={`${poppins.variable} antialiased`}
       suppressHydrationWarning
     >
       <head>

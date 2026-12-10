@@ -9,7 +9,7 @@ export function webManifest(): MetadataRoute.Manifest {
     description: `Brackets, blanqueamiento dental, implantes, endodoncia, prótesis y odontopediatría en Tarapoto. Agenda tu cita por WhatsApp al ${site.phoneDisplay}.`,
     start_url: "/",
     display: "standalone",
-    theme_color: "#2364C2",
+    theme_color: "#00A3D6",
     background_color: "#FFFFFF",
     lang: "es-PE",
     icons: [

@@ -58,7 +58,7 @@ export function PageHeader({ title, emphasis, description, crumbs, accent = fals
 
           <h1
             id="page-title"
-            className="mx-auto mt-4 max-w-3xl font-display text-[2.75rem] font-normal leading-[0.98] tracking-[-0.045em] text-heading sm:text-6xl lg:text-[3.5rem]"
+            className="mx-auto mt-4 max-w-3xl font-display text-[2.75rem] font-normal leading-[0.98] tracking-[-0.045em] text-title sm:text-6xl lg:text-[3.5rem]"
           >
             {title}
             {emphasis ? <> <strong className="font-extrabold">{emphasis}</strong></> : null}

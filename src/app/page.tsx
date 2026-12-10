@@ -52,11 +52,11 @@ export default function Home() {
         <Testimonials number="03" />
         {/* Testimonials (mist) sits between About and Location when shown; otherwise Location takes the mist tone */}
         <Location number={n(4)} surface={hasTestimonials ? "white" : "mist"} />
-        <WaveDivider from={hasTestimonials ? "bg-bg" : "bg-surface"} to="var(--color-surface-accent)" />
+        <WaveDivider from={hasTestimonials ? "bg-bg" : "bg-surface"} to="var(--color-surface-brand)" />
         <BookingSection number={n(5)} tone="aqua" />
         <WaveDivider
-          from="bg-surface-accent"
-          to="var(--color-surface-deep)"
+          from="bg-surface-brand"
+          to="var(--color-surface-footer)"
           flip
         />
       </main>

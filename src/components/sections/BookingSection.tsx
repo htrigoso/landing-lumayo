@@ -7,20 +7,20 @@ import { defaultWhatsappMessage, site, whatsappUrl } from "@/lib/site";
 
 /**
  * Booking band. `tone="blue"` (default) is the Azul clínico band used on most pages.
- * `tone="aqua"` is the Aqua Vital band with azul-950 text, used on the home page.
+ * `tone="aqua"` is the pale celeste band (Brand Book 2026 V2 surface) with dark text, used on home and promos.
  */
 export function BookingSection({ number, tone = "blue" }: { number: string; tone?: "blue" | "aqua" }) {
   const aqua = tone === "aqua";
   const t = aqua
     ? {
-        section: "bg-surface-accent text-on-accent",
+        section: "bg-surface-brand text-heading",
         backdrop: "aqua" as const,
         isotype: "-bottom-44 left-[4%] -z-10 w-[24rem] !opacity-[0.08] sm:w-[30rem] lg:-bottom-52 lg:left-[6%] lg:w-[34rem]",
-        label: "text-azul-900",
-        rule: "bg-on-accent/50",
-        title: "!text-on-accent",
-        body: "text-on-accent",
-        link: "text-on-accent underline decoration-primary decoration-2 underline-offset-4 hover:text-azul-900",
+        label: "text-celeste-800",
+        rule: "bg-celeste-800/40",
+        title: "!text-title",
+        body: "text-text",
+        link: "text-celeste-800 underline decoration-primary decoration-2 underline-offset-4 hover:text-celeste-900",
       }
     : {
         section: "bg-surface-inverse text-text-inverse",

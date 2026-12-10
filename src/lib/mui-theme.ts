@@ -2,15 +2,15 @@ import type {} from "@mui/x-date-pickers/themeAugmentation";
 import { createTheme } from "@mui/material/styles";
 
 // MUI derives color variants (alpha, contrast text) from palette values and rejects `var()`.
-// The palette therefore keeps one literal, azul-700 (= --color-primary). Every visible style
+// The palette therefore keeps one literal, celeste-600 (= --color-primary). Every visible style
 // below reads the CSS tokens through `var()`, so the palette literal never reaches the UI directly.
-const PALETTE_PRIMARY = "#2364c2";
+const PALETTE_PRIMARY = "#00A3D6";
 
-const FONT_FAMILY = "var(--font-montserrat), system-ui, sans-serif";
+const FONT_FAMILY = "var(--font-poppins), system-ui, sans-serif";
 
 export const brandTheme = createTheme({
   palette: {
-    primary: { main: PALETTE_PRIMARY, contrastText: "#ffffff" },
+    primary: { main: PALETTE_PRIMARY, dark: "#007A9E", contrastText: "#FFFFFF" },
   },
   typography: {
     fontFamily: FONT_FAMILY,
