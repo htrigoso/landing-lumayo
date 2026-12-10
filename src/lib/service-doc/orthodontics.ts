@@ -238,7 +238,7 @@ export const orthodonticsDocs: Record<string, ServiceDoc> = {
         "blocks": [
           {
             "type": "p",
-            "text": "En Lumayo te explicamos tu diagnóstico y tus opciones antes de empezar, conoces el costo desde la evaluación y te acompañamos en cada control hasta el retiro de los brackets. Nos encuentras en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto, de lunes a viernes."
+            "text": "En Lumayo te explicamos tu diagnóstico y tus opciones antes de empezar, conoces el costo desde la evaluación y te acompañamos en cada control hasta el retiro de los brackets. Nos encuentras en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto, de lunes a sábado."
           }
         ],
         "subsections": []
@@ -271,7 +271,7 @@ export const orthodonticsDocs: Record<string, ServiceDoc> = {
         "a": "No. Los adultos también pueden usar brackets si sus dientes y encías están sanos. El dentista lo confirma en la evaluación."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // brackets-ceramicos
   "brackets-ceramicos": {
@@ -535,7 +535,7 @@ export const orthodonticsDocs: Record<string, ServiceDoc> = {
         "a": "En algunos casos sí. El dentista evalúa en qué etapa estás y si el cambio conviene para tu tratamiento."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // brackets-autoligables
   "brackets-autoligables": {
@@ -802,7 +802,7 @@ export const orthodonticsDocs: Record<string, ServiceDoc> = {
         "a": "Sí, existen versiones de color parecido al diente. Pregunta en tu evaluación si son adecuados para tu caso."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // brackets-de-zafiro
   "brackets-zafiro": {
@@ -1071,7 +1071,7 @@ export const orthodonticsDocs: Record<string, ServiceDoc> = {
         "a": "Sí, se suelen combinar con ligas o arcos de tono discreto. El dentista te indica las opciones disponibles."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // brackets-de-porcelana
   "brackets-porcelana": {
@@ -1348,7 +1348,7 @@ export const orthodonticsDocs: Record<string, ServiceDoc> = {
         "a": "Conviene evitar alimentos muy duros o pegajosos para no fracturar los brackets. El dentista te da una lista de cuidados."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // ortodoncia-lingual
   "ortodoncia-lingual": {
@@ -1612,7 +1612,7 @@ export const orthodonticsDocs: Record<string, ServiceDoc> = {
         "a": "En algunos casos sí. El especialista define la combinación según tu mordida y tu presupuesto."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // invisalign
   "invisalign": {
@@ -1876,6 +1876,6 @@ export const orthodonticsDocs: Record<string, ServiceDoc> = {
         "a": "Es normal sentir presión los primeros días de cada nuevo alineador. Suele ser más leve que la molestia de los ajustes con brackets."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
 };

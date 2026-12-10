@@ -101,7 +101,7 @@ export function clinicJsonLd(): WithContext<Dentist> {
     },
     openingHoursSpecification: site.hours.shifts.map((shift) => ({
       "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
       opens: shift.opens,
       closes: shift.closes,
     })),

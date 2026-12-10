@@ -256,7 +256,7 @@ export const veneersDocs: Record<string, ServiceDoc> = {
         "a": "La resina no cambia de color con el blanqueamiento. Si quieres aclarar el tono, conviene hacerlo antes de colocar las carillas."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // carillas-de-porcelana
   "carillas-porcelana": {
@@ -512,7 +512,7 @@ export const veneersDocs: Record<string, ServiceDoc> = {
         "a": "No cuando se diseñan con el color, la forma y la translucidez adecuados para tu rostro. Por eso hacemos pruebas antes del cementado final."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // carillas-de-zirconio
   "carillas-zirconio": {
@@ -775,7 +775,7 @@ export const veneersDocs: Record<string, ServiceDoc> = {
         "a": "Pueden ser una opción si el diente se oscureció, aunque a veces se recomienda una corona. El dentista evalúa cuánta estructura queda."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // carillas-de-disilicato-de-litio
   "carillas-disilicato": {
@@ -1038,7 +1038,7 @@ export const veneersDocs: Record<string, ServiceDoc> = {
         "a": "E.max es una marca comercial de disilicato de litio. El dentista te indica el material y el laboratorio que se usarán en tu caso."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // carillas-ultrafinas
   "carillas-ultrafinas": {
@@ -1299,6 +1299,6 @@ export const veneersDocs: Record<string, ServiceDoc> = {
         "a": "Personas con dientes muy oscuros, muy adelantados o con apiñamiento marcado, o con caries o enfermedad de encías sin tratar."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
 };

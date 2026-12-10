@@ -220,7 +220,7 @@ export const restorationDocs: Record<string, ServiceDoc> = {
         "blocks": [
           {
             "type": "p",
-            "text": "Te mostramos el diagnóstico antes de tocar el diente, usamos resinas del color natural y te damos el costo por pieza desde el inicio. Atendemos de lunes a viernes en La Banda de Shilcayo, Tarapoto."
+            "text": "Te mostramos el diagnóstico antes de tocar el diente, usamos resinas del color natural y te damos el costo por pieza desde el inicio. Atendemos de lunes a sábado en La Banda de Shilcayo, Tarapoto."
           }
         ],
         "subsections": []
@@ -249,7 +249,7 @@ export const restorationDocs: Record<string, ServiceDoc> = {
         "a": "Sí, la resina se endurece con luz en la misma cita. Si te pusieron anestesia, espera a que pase el adormecimiento."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // curaciones-dentales
   "curaciones": {
@@ -505,7 +505,7 @@ export const restorationDocs: Record<string, ServiceDoc> = {
         "a": "Puede durar varios años con buena higiene y controles. El dentista la revisa en cada visita."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // endodoncia
   "endodoncia": {
@@ -771,6 +771,6 @@ export const restorationDocs: Record<string, ServiceDoc> = {
         "a": "Puede durar muchos años si se restaura bien y se mantiene una buena higiene. Los controles ayudan a detectar problemas a tiempo."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
 };

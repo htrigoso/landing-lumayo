@@ -249,7 +249,7 @@ export const aestheticsDocs: Record<string, ServiceDoc> = {
         "a": "La planificación no. Algunos tratamientos, como ciertas carillas, sí pueden requerir una preparación mínima; el dentista te lo explica antes."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // blanqueamiento-dental
   "blanqueamiento": {
@@ -517,6 +517,6 @@ export const aestheticsDocs: Record<string, ServiceDoc> = {
         "a": "Depende del color de partida y del tipo de mancha. En la evaluación registramos tu tono inicial y te damos una expectativa realista."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
 };

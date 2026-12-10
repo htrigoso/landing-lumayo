@@ -9,16 +9,16 @@ export const site = {
   email: "hola.lumayo@gmail.com",
   /** Registered legal entity, confirmed by the clinic. Used for JSON-LD legalName/taxID and the AI files. */
   legal: { name: "CORPORACIÓN ODONTOLÓGICA U & T E.I.R.L.", ruc: "20616685393" },
-  /** Opening hours (Mon–Fri, split shift). Single source for UI, JSON-LD and llms.txt. */
+  /** Opening hours (Mon–Sat, split shift). Single source for UI, JSON-LD and llms.txt. */
   hours: {
-    days: "Lunes a viernes",
-    daysShort: "Lun. a vie.",
+    days: "Lunes a sábado",
+    daysShort: "Lun. a sáb.",
     shifts: [
       { opens: "08:00", closes: "13:00" },
       { opens: "15:00", closes: "20:00" },
     ],
   },
-  hoursDisplay: "Lun. a vie. 8:00 a. m. – 1:00 p. m. y 3:00 – 8:00 p. m.",
+  hoursDisplay: "Lun. a sáb. 8:00 a. m. – 1:00 p. m. y 3:00 – 8:00 p. m.",
   /** One line per shift for footer and location. */
   hoursShiftLines: ["8:00 a. m. – 1:00 p. m.", "3:00 p. m. – 8:00 p. m."],
   whatsappNumber: "51986382607",

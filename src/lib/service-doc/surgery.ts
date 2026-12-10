@@ -255,7 +255,7 @@ export const surgeryDocs: Record<string, ServiceDoc> = {
         "a": "La mayoría de personas retoma sus actividades al día siguiente. Evita el ejercicio intenso durante las primeras 24 a 48 horas."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // extraccion-de-la-muela-del-juicio
   "muelas-del-juicio": {
@@ -509,7 +509,7 @@ export const surgeryDocs: Record<string, ServiceDoc> = {
         "a": "Por lo general uno a tres días de reposo relativo, según la complejidad de la extracción."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // implantes-dentales
   "implantes": {
@@ -786,7 +786,7 @@ export const surgeryDocs: Record<string, ServiceDoc> = {
         "a": "Sí, aunque con el tiempo el hueso puede reducirse. Con una tomografía vemos si hay hueso suficiente o si se necesita injerto."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // protesis-dental
   "protesis": {
@@ -1029,7 +1029,7 @@ export const surgeryDocs: Record<string, ServiceDoc> = {
         "blocks": [
           {
             "type": "p",
-            "text": "Diseñamos tu prótesis a medida, la probamos antes de entregarla y te acompañamos en los ajustes de adaptación. Atención sin apuros en nuestro centro de Tarapoto, de lunes a viernes."
+            "text": "Diseñamos tu prótesis a medida, la probamos antes de entregarla y te acompañamos en los ajustes de adaptación. Atención sin apuros en nuestro centro de Tarapoto, de lunes a sábado."
           }
         ],
         "subsections": []
@@ -1058,6 +1058,6 @@ export const surgeryDocs: Record<string, ServiceDoc> = {
         "a": "En general se recomienda retirarla por la noche para que las encías descansen. El dentista te da indicaciones para tu caso."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
 };

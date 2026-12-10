@@ -237,7 +237,7 @@ export const preventionDocs: Record<string, ServiceDoc> = {
         "blocks": [
           {
             "type": "p",
-            "text": "Revisamos tus dientes y encías en la misma cita, usamos instrumental esterilizado con protocolos de bioseguridad y te damos recomendaciones para tu caso. Atendemos de lunes a viernes en La Banda de Shilcayo, Tarapoto."
+            "text": "Revisamos tus dientes y encías en la misma cita, usamos instrumental esterilizado con protocolos de bioseguridad y te damos recomendaciones para tu caso. Atendemos de lunes a sábado en La Banda de Shilcayo, Tarapoto."
           }
         ],
         "subsections": []
@@ -266,7 +266,7 @@ export const preventionDocs: Record<string, ServiceDoc> = {
         "a": "Por lo general entre 30 y 60 minutos, según la cantidad de sarro y el estado de las encías."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // fluor-barniz
   "fluor-barniz": {
@@ -505,7 +505,7 @@ export const preventionDocs: Record<string, ServiceDoc> = {
         "a": "Sí, sobre todo si tienen riesgo alto de caries, sensibilidad o boca seca."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // fluor-en-gel
   "fluor-gel": {
@@ -743,7 +743,7 @@ export const preventionDocs: Record<string, ServiceDoc> = {
         "a": "Puede ayudar a reducirla al reforzar el esmalte. Si la sensibilidad persiste, el dentista revisa la causa."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
   // sellantes-de-fosas-y-fisuras
   "sellantes": {
@@ -990,6 +990,6 @@ export const preventionDocs: Record<string, ServiceDoc> = {
         "a": "Lo ideal es poco después de que salen las muelas permanentes, hacia los 6 y los 12 años."
       }
     ],
-    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
+    "closing": "Agenda tu evaluación en Lumayo. Escríbenos por WhatsApp o llámanos al 986 382 607. Estamos en Jr. Miraflores 230, La Banda de Shilcayo, Tarapoto. Atendemos de lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m."
   },
 };

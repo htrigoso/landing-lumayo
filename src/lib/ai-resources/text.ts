@@ -10,10 +10,10 @@ export function formatTime(hhmm: string): string {
   return `${hours % 12 || 12}:${String(minutes).padStart(2, "0")} ${suffix}`;
 }
 
-/** Opening hours as one line, e.g. "lunes a viernes de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m. Sábados y domingos cerrado." */
+/** Opening hours as one line, e.g. "lunes a sábado de 8:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 8:00 p. m. Domingos cerrado." */
 export function hoursText(): string {
   const shifts = site.hours.shifts.map((shift) => `${formatTime(shift.opens)} a ${formatTime(shift.closes)}`).join(" y de ");
-  return `${site.hours.days.toLowerCase()} de ${shifts} Sábados y domingos cerrado.`;
+  return `${site.hours.days.toLowerCase()} de ${shifts} Domingos cerrado.`;
 }
 
 /** One confirmed price as text. The unit comes from the label ("Precio por pieza" → "por pieza"). */

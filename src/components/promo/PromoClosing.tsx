@@ -12,7 +12,7 @@ export function PromoClosing() {
           <h2 id="cierre-title" className="section-title">
             Aprovecha el <strong>30% en diciembre</strong>
           </h2>
-          <p className="mt-3 max-w-md text-pretty leading-relaxed text-text">Escríbenos y coordinamos tu cita. Atendemos de lunes a viernes.</p>
+          <p className="mt-3 max-w-md text-pretty leading-relaxed text-text">Escríbenos y coordinamos tu cita. Atendemos de lunes a sábado.</p>
         </div>
         <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
           <PromoLink cta="closing" className="btn btn-wa text-base">
