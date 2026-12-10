@@ -38,7 +38,7 @@ type BackTheme = {
 const frontThemes: Record<CardVariant, FrontTheme> = {
   classic: {
     surface:
-      "bg-azul-700 text-white",
+      "bg-primary text-white",
     weight: "font-medium",
     glow: "bg-[radial-gradient(circle_at_100%_100%,color-mix(in_srgb,var(--color-aqua-400)_22%,transparent),transparent_35%)]",
     logoSrc: "/lumayo+centro-white.svg",
@@ -87,7 +87,7 @@ const frontThemes: Record<CardVariant, FrontTheme> = {
 const backThemes: Record<CardVariant, BackTheme> = {
   classic: {
     surface:
-      "bg-white text-azul-950",
+      "bg-white text-primary-text",
     accent: "bg-aqua-500",
     qrRing: "ring-border",
     qrStops: ["var(--color-azul-700)", "var(--color-aqua-500)"],
@@ -102,7 +102,7 @@ const backThemes: Record<CardVariant, BackTheme> = {
   },
   gold: {
     surface:
-      "bg-[linear-gradient(115deg,var(--color-card-gold-paper)_0%,var(--color-card-gold-cream)_55%,var(--color-card-gold-sand)_100%)] text-azul-950",
+      "bg-[linear-gradient(115deg,var(--color-card-gold-paper)_0%,var(--color-card-gold-cream)_55%,var(--color-card-gold-sand)_100%)] text-primary-text",
     accent: "bg-card-gold-deep",
     qrRing: "ring-card-gold-ring",
     qrStops: ["var(--color-azul-950)", "var(--color-card-gold-deep)"],
@@ -220,8 +220,8 @@ export function CardFront({ variant = "classic" }: { variant?: CardVariant }) {
         <Image
           src={t.logoSrc}
           alt="Lumayo, centro odontológico"
-          width={534}
-          height={180}
+          width={492}
+          height={157}
           unoptimized
           className="h-auto w-[33cqw]"
         />
@@ -274,8 +274,8 @@ export function CardBack({ variant = "classic" }: { variant?: CardVariant }) {
             <Image
               src="/lumayo+centro.svg"
               alt="Lumayo, centro odontológico"
-              width={534}
-              height={180}
+              width={492}
+              height={157}
               unoptimized
               className="h-auto w-[31cqw]"
             />
@@ -284,9 +284,9 @@ export function CardBack({ variant = "classic" }: { variant?: CardVariant }) {
 
             <dl className="mt-[4cqw] grid gap-y-[3.2cqw]">
               <div className="flex items-start gap-[2.6cqw]">
-                <PinIcon className="mt-[0.4cqw] size-[5.4cqw] shrink-0 text-primary" />
+                <PinIcon className="mt-[0.4cqw] size-[5.4cqw] shrink-0 text-primary-text" />
                 <div className="min-w-0">
-                  <dt className="text-[1.9cqw] font-medium tracking-[0.3em] text-primary uppercase">Visítanos</dt>
+                  <dt className="text-[1.9cqw] font-medium tracking-[0.3em] text-primary-text uppercase">Visítanos</dt>
                   <dd className="text-[3.2cqw] leading-tight font-extrabold whitespace-nowrap">
                     {site.address.street}
                   </dd>
@@ -297,9 +297,9 @@ export function CardBack({ variant = "classic" }: { variant?: CardVariant }) {
               </div>
 
               <div className="flex items-start gap-[2.6cqw]">
-                <WhatsappIcon className="mt-[0.4cqw] size-[5.4cqw] shrink-0 text-primary" />
+                <WhatsappIcon className="mt-[0.4cqw] size-[5.4cqw] shrink-0 text-primary-text" />
                 <div className="min-w-0">
-                  <dt className="text-[1.9cqw] font-medium tracking-[0.3em] text-primary uppercase">Reserva tu cita</dt>
+                  <dt className="text-[1.9cqw] font-medium tracking-[0.3em] text-primary-text uppercase">Reserva tu cita</dt>
                   <dd className="text-[3.2cqw] leading-tight font-extrabold whitespace-nowrap">
                     WhatsApp: {lumayoCard.card.whatsappDisplay}
                   </dd>
@@ -323,7 +323,7 @@ export function CardBack({ variant = "classic" }: { variant?: CardVariant }) {
         <p className="mt-[2.4cqw] text-[1.9cqw] font-medium tracking-[0.3em] uppercase">Síguenos</p>
         <ul className="mt-[1.4cqw] grid grid-cols-4">
           <li className="flex items-center gap-[1.4cqw] text-[2.3cqw] font-medium whitespace-nowrap">
-            <FacebookIcon className="size-[4cqw] shrink-0 text-primary" />
+            <FacebookIcon className="size-[4cqw] shrink-0 text-primary-text" />
             Facebook
           </li>
           <li className="flex items-center gap-[1.4cqw] text-[2.3cqw] font-medium whitespace-nowrap">

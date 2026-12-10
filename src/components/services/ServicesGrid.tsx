@@ -97,7 +97,7 @@ export function ServicesGrid({ linkMode = false, activeCategory }: ServicesGridP
           {filters.map((f) => {
             const active = f.id === filter;
             const className = `relative flex min-h-11 cursor-pointer items-center gap-2 whitespace-nowrap rounded-full border px-4 text-sm font-semibold transition-colors duration-300 ${
-              active ? "border-primary text-text-inverse" : "border-border-input bg-bg text-primary hover:border-accent-strong"
+              active ? "border-primary text-text-inverse" : "border-border-input bg-bg text-primary-text hover:border-accent-strong"
             }`;
             const preload = {
               onPointerEnter: () => preloadCategory(f.id),
@@ -285,7 +285,7 @@ function ServiceCard({ service: s, showCategory, reduceMotion, index }: CardProp
             target="_blank"
             rel="noopener"
             aria-label={`Consultar ${s.name.toLowerCase()} por WhatsApp`}
-            className="relative z-10 grid size-10 shrink-0 place-items-center rounded-full bg-surface-soft text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-text-inverse"
+            className="relative z-10 grid size-10 shrink-0 place-items-center rounded-full bg-surface-soft text-primary-text transition-colors duration-300 group-hover:bg-primary group-hover:text-text-inverse"
           >
             <WhatsappIcon className="size-5" />
           </a>
@@ -304,7 +304,7 @@ function EvaluationTile({ className, reduceMotion, index }: { className: string;
     >
       <IsotypeWatermark animated className="-bottom-10 -right-10 -z-10 w-56 !opacity-[0.1] group-hover:!opacity-[0.16]" />
       <div className="max-w-md">
-        <span className="grid size-14 place-items-center rounded-full bg-bg text-primary">
+        <span className="grid size-14 place-items-center rounded-full bg-bg text-primary-text">
           <CalendarIcon className="size-7" />
         </span>
         <h3 className="mt-5 font-display text-xl font-bold leading-snug text-heading sm:text-2xl">¿No sabes qué tratamiento necesitas?</h3>

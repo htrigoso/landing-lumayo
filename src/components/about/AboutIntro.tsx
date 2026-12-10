@@ -39,7 +39,7 @@ export function AboutIntro() {
           </p>
           <ul className="mt-8 grid gap-x-6 gap-y-4 sm:grid-cols-2">
             {points.map((p) => (
-              <li key={p} className="flex items-center gap-3 font-semibold text-primary">
+              <li key={p} className="flex items-center gap-3 font-semibold text-primary-text">
                 <span className="grid size-7 shrink-0 place-items-center rounded-full bg-primary text-white">
                   <CheckIcon className="size-4" />
                 </span>

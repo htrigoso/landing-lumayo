@@ -147,7 +147,7 @@ export function AgeStagesCarousel({ items }: AgeStagesCarouselProps) {
   return (
     <div className="relative">
       <div className="flex items-center justify-between gap-4">
-        <p className="font-semibold tabular-nums text-primary" aria-hidden="true">
+        <p className="font-semibold tabular-nums text-primary-text" aria-hidden="true">
           {String(activeIndex + 1).padStart(2, "0")} / {String(total).padStart(2, "0")}
         </p>
         <div className="flex items-center gap-3">
@@ -156,7 +156,7 @@ export function AgeStagesCarousel({ items }: AgeStagesCarouselProps) {
             onClick={handlePrev}
             disabled={!canPrev}
             aria-label="Etapa anterior"
-            className="inline-flex size-12 items-center justify-center rounded-full border border-primary/20 bg-white text-primary transition hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus disabled:cursor-not-allowed disabled:opacity-40 motion-reduce:transition-none"
+            className="inline-flex size-12 items-center justify-center rounded-full border border-primary/20 bg-white text-primary-text transition hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus disabled:cursor-not-allowed disabled:opacity-40 motion-reduce:transition-none"
           >
             <ArrowRightIcon aria-hidden="true" className="size-5 rotate-180" />
           </button>
@@ -165,7 +165,7 @@ export function AgeStagesCarousel({ items }: AgeStagesCarouselProps) {
             onClick={handleNext}
             disabled={!canNext}
             aria-label="Etapa siguiente"
-            className="inline-flex size-12 items-center justify-center rounded-full border border-primary/20 bg-white text-primary transition hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus disabled:cursor-not-allowed disabled:opacity-40 motion-reduce:transition-none"
+            className="inline-flex size-12 items-center justify-center rounded-full border border-primary/20 bg-white text-primary-text transition hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus disabled:cursor-not-allowed disabled:opacity-40 motion-reduce:transition-none"
           >
             <ArrowRightIcon aria-hidden="true" className="size-5" />
           </button>
@@ -200,16 +200,16 @@ export function AgeStagesCarousel({ items }: AgeStagesCarouselProps) {
                     {item.badge}
                   </span>
                 ) : null}
-                <span className="absolute bottom-4 left-4 rounded-full bg-white/90 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-primary">
+                <span className="absolute bottom-4 left-4 rounded-full bg-white/90 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-primary-text">
                   {item.age}
                 </span>
               </div>
 
               <div className="flex flex-col justify-center p-6 sm:p-8">
-                <span aria-hidden="true" className="font-display text-5xl font-extrabold text-primary/15">
+                <span aria-hidden="true" className="font-display text-5xl font-extrabold text-primary-text/15">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <h3 className="mt-2 text-2xl font-extrabold text-primary">{item.title}</h3>
+                <h3 className="mt-2 text-2xl font-extrabold text-primary-text">{item.title}</h3>
                 <ul className="mt-5 grid gap-3">
                   {item.tips.map((tip) => (
                     <li key={tip} className="flex gap-3 text-base leading-relaxed text-text">

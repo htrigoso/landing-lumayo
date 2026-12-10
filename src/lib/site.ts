@@ -101,7 +101,7 @@ export const lumayoCard = {
   heroHighlight: "Hasta 20% de descuento en tus tratamientos",
   plans,
   card: {
-    whatsappDisplay: "975 225 531", // TODO: confirmar (difiere de site.phoneDisplay)
+    whatsappDisplay: site.phoneDisplay,
     domain: "www.lumayo.pe",
   },
   perks: [

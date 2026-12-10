@@ -41,7 +41,7 @@ export function About() {
           className="relative z-10 -mt-12 overflow-hidden rounded-2xl bg-bg p-6 shadow-lift sm:mx-6 sm:p-10 lg:mx-0 lg:mt-0 lg:w-[50%]"
         >
           <IsotypeWatermark className="-bottom-12 -left-14 w-64" />
-          <p className="relative flex items-center gap-3 text-sm font-medium tabular-nums text-primary">
+          <p className="relative flex items-center gap-3 text-sm font-medium tabular-nums text-primary-text">
             02
             <span aria-hidden="true" className="h-px w-8 bg-primary" />
             Por qué Lumayo

@@ -36,7 +36,7 @@ function ServiceCard({ service }: { service: Service }) {
       <div className="flex flex-1 flex-col gap-2 p-5">
         <h3 className="text-lg font-semibold text-heading">{service.name}</h3>
         <p className="text-sm leading-relaxed text-text">{service.description}</p>
-        {price && <p className="text-sm font-semibold text-primary">{price}</p>}
+        {price && <p className="text-sm font-semibold text-primary-text">{price}</p>}
         <PromoLink cta="service" service={service.name} className="btn btn-wa mt-auto w-full text-base">
           Pedir por WhatsApp
         </PromoLink>

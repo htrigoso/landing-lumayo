@@ -101,7 +101,7 @@ function MobileDrawer({ open, onClose, returnFocusTo }: { open: boolean; onClose
                 type="button"
                 onClick={onClose}
                 aria-label="Cerrar menú"
-                className="grid size-11 cursor-pointer place-items-center rounded-full bg-surface text-primary transition hover:bg-surface-soft"
+                className="grid size-11 cursor-pointer place-items-center rounded-full bg-surface text-primary-text transition hover:bg-surface-soft"
               >
                 <CloseIcon className="size-5" />
               </button>
@@ -122,7 +122,7 @@ function MobileDrawer({ open, onClose, returnFocusTo }: { open: boolean; onClose
                       href={l.href}
                       onClick={onClose}
                       aria-current={isActivePath(pathname, l.href) ? "page" : undefined}
-                      className="group flex min-h-13 items-center justify-between rounded-2xl px-4 py-3 text-lg font-semibold text-primary transition-colors hover:bg-surface aria-[current=page]:bg-surface"
+                      className="group flex min-h-13 items-center justify-between rounded-2xl px-4 py-3 text-lg font-semibold text-primary-text transition-colors hover:bg-surface aria-[current=page]:bg-surface"
                     >
                       <span className="flex items-center">
                         {l.label}
@@ -138,7 +138,7 @@ function MobileDrawer({ open, onClose, returnFocusTo }: { open: boolean; onClose
                               href={c.href}
                               onClick={onClose}
                               aria-current={isActivePath(pathname, c.href) ? "page" : undefined}
-                              className="flex min-h-11 items-center rounded-xl px-3 py-2 text-base font-medium text-text transition-colors hover:bg-surface hover:text-primary aria-[current=page]:text-primary"
+                              className="flex min-h-11 items-center rounded-xl px-3 py-2 text-base font-medium text-text transition-colors hover:bg-surface hover:text-primary-text aria-[current=page]:text-primary-text"
                             >
                               {c.label}
                             </Link>
@@ -224,7 +224,7 @@ export function Header() {
                   <Link
                     href={l.href}
                     aria-current={isActivePath(pathname, l.href) ? "page" : undefined}
-                    className="rounded-full px-2 py-2 text-[0.95rem] font-semibold text-heading transition-colors hover:bg-surface hover:text-primary aria-[current=page]:bg-surface-soft aria-[current=page]:text-primary"
+                    className="rounded-full px-2 py-2 text-[0.95rem] font-semibold text-primary-text transition-colors hover:bg-surface hover:text-celeste-800 aria-[current=page]:bg-surface-soft aria-[current=page]:text-celeste-800"
                   >
                     {l.label}
                     {/* Hidden below xl so the nav does not overflow at 1024 px */}
@@ -255,7 +255,7 @@ export function Header() {
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label="Abrir menú"
-            className="inline-flex size-11 cursor-pointer items-center justify-center rounded-full text-primary hover:bg-surface lg:hidden"
+            className="inline-flex size-11 cursor-pointer items-center justify-center rounded-full text-primary-text hover:bg-surface lg:hidden"
           >
             <MenuIcon className="size-6" />
           </button>

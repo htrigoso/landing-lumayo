@@ -4,7 +4,7 @@ import { priceSources, type Service } from "@/lib/site";
 
 /** Disclaimer and public sources for the market price ranges. Shared by the table and the type pages. */
 export function PriceSourceNote({ className = "" }: { className?: string }) {
-  const linkClass = "font-semibold text-primary underline-offset-4 hover:underline";
+  const linkClass = "font-semibold text-primary-text underline-offset-4 hover:underline";
   return (
     <p className={`text-sm text-text ${className}`}>
       Rangos referenciales del mercado peruano (2026), no son precios de Lumayo. El precio final depende de tu evaluación. Fuentes:{" "}

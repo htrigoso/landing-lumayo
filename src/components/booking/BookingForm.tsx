@@ -163,7 +163,7 @@ export function BookingForm({
 
       <div className={`space-y-3 ${headingId ? "" : "px-6 pb-6 pt-0 sm:px-7"}`}>
         <div>
-          <label htmlFor={ids.name} className="mb-1 block text-sm font-semibold text-primary">
+          <label htmlFor={ids.name} className="mb-1 block text-sm font-semibold text-primary-text">
             Nombre{" "}
             <span className="text-accent-text" aria-hidden="true">
               *
@@ -192,7 +192,7 @@ export function BookingForm({
         </div>
 
         <div>
-          <label htmlFor={ids.service} className="mb-1 block text-sm font-semibold text-primary">
+          <label htmlFor={ids.service} className="mb-1 block text-sm font-semibold text-primary-text">
             Servicio{" "}
             <span className="text-accent-text" aria-hidden="true">
               *
@@ -227,7 +227,7 @@ export function BookingForm({
               strokeWidth="2"
               strokeLinecap="round"
               strokeLinejoin="round"
-              className="pointer-events-none absolute right-4 top-1/2 size-4 -translate-y-1/2 text-primary"
+              className="pointer-events-none absolute right-4 top-1/2 size-4 -translate-y-1/2 text-primary-text"
             >
               <path d="m6 9 6 6 6-6" />
             </svg>
@@ -240,7 +240,7 @@ export function BookingForm({
         </div>
 
         <div>
-          <label htmlFor={ids.date} id={`${ids.date}-label`} className="mb-1 block text-sm font-semibold text-primary">
+          <label htmlFor={ids.date} id={`${ids.date}-label`} className="mb-1 block text-sm font-semibold text-primary-text">
             Fecha preferida <span className="font-normal text-text">(opcional)</span>
           </label>
           <BrandDatePicker
@@ -255,7 +255,7 @@ export function BookingForm({
         </div>
 
         <fieldset>
-          <legend className="mb-1 block text-sm font-semibold text-primary">Turno</legend>
+          <legend className="mb-1 block text-sm font-semibold text-primary-text">Turno</legend>
           {/* Pill toggle, like the brandbook's pill controls */}
           <div className="grid grid-cols-2 gap-1 rounded-full bg-surface p-1">
             {(["Mañana", "Tarde"] as const).map((s) => (
@@ -296,7 +296,7 @@ export function BookingForm({
                 initial={{ opacity: 0, y: 6 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0 }}
-                className="flex items-start gap-2 rounded-xl bg-surface px-3 py-2 text-sm text-primary"
+                className="flex items-start gap-2 rounded-xl bg-surface px-3 py-2 text-sm text-primary-text"
               >
                 <CheckIcon className="mt-0.5 size-4 shrink-0 text-accent-text" />
                 Abrimos WhatsApp con tu solicitud. Solo presiona enviar y te responderemos pronto.

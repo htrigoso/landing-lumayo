@@ -75,7 +75,7 @@ export function SearchResultRow({ id, entry, query, active, onHover, onOpen }: S
         <span className="block truncate font-display text-base leading-snug text-heading">
           {highlight(entry.title, query).map((segment, index) =>
             segment.match ? (
-              <mark key={index} className="bg-transparent font-bold text-primary">
+              <mark key={index} className="bg-transparent font-bold text-primary-text">
                 {segment.text}
               </mark>
             ) : (

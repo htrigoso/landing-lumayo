@@ -18,7 +18,7 @@ export function SearchCategoryGrid({ onSelect }: { onSelect: (categoryId: string
               onClick={() => onSelect(category.id)}
               className="flex min-h-16 items-center gap-3 rounded-2xl bg-bg p-3 ring-1 ring-border transition hover:bg-surface-soft"
             >
-              <span className="grid size-10 shrink-0 place-items-center rounded-full bg-surface text-primary">
+              <span className="grid size-10 shrink-0 place-items-center rounded-full bg-surface text-primary-text">
                 {Icon && <Icon className="size-5" />}
               </span>
               <span className="min-w-0 font-semibold leading-snug text-heading">{category.label}</span>

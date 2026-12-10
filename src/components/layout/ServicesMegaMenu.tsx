@@ -110,7 +110,7 @@ export function ServicesMegaMenu({ label, href, pathname }: { label: string; hre
           href={href}
           onClick={close}
           aria-current={active ? "page" : undefined}
-          className="rounded-full py-2 pl-2 text-[0.95rem] font-semibold text-heading transition-colors hover:text-primary aria-[current=page]:text-primary"
+          className="rounded-full py-2 pl-2 text-[0.95rem] font-semibold text-primary-text transition-colors hover:text-celeste-800 aria-[current=page]:text-celeste-800"
         >
           {label}
         </Link>
@@ -122,7 +122,7 @@ export function ServicesMegaMenu({ label, href, pathname }: { label: string; hre
           aria-expanded={open}
           aria-haspopup="true"
           aria-controls={panelId}
-          className="inline-flex size-8 cursor-pointer items-center justify-center rounded-full text-heading transition-colors hover:text-primary xl:mr-1"
+          className="inline-flex size-8 cursor-pointer items-center justify-center rounded-full text-heading transition-colors hover:text-primary-text xl:mr-1"
         >
           <ChevronDownIcon className={`size-3.5 transition-transform duration-200 ${open ? "rotate-180" : ""}`} />
         </button>
@@ -160,17 +160,17 @@ export function ServicesMegaMenu({ label, href, pathname }: { label: string; hre
                             className="group relative flex items-center gap-3 rounded-xl px-3 py-2.5 transition-colors hover:bg-surface data-[active]:bg-surface before:absolute before:left-0 before:top-1/2 before:h-6 before:w-1 before:-translate-y-1/2 before:rounded-full before:bg-primary before:opacity-0 data-[active]:before:opacity-100"
                           >
                             {LeadIcon && (
-                              <span className="grid size-9 shrink-0 place-items-center rounded-full bg-surface-soft text-primary">
+                              <span className="grid size-9 shrink-0 place-items-center rounded-full bg-surface-soft text-primary-text">
                                 <LeadIcon className="size-5" />
                               </span>
                             )}
                             <span className="flex-1 min-w-0">
-                              <span className="block text-[0.95rem] font-semibold text-heading group-data-[active]:text-primary">{c.label}</span>
+                              <span className="block text-[0.95rem] font-semibold text-heading group-data-[active]:text-primary-text">{c.label}</span>
                               <span className="block text-xs text-text-muted">
                                 {services.length} servicio{services.length === 1 ? "" : "s"}
                               </span>
                             </span>
-                            <ArrowRightIcon className="size-4 text-primary opacity-0 transition-opacity group-data-[active]:opacity-100" />
+                            <ArrowRightIcon className="size-4 text-primary-text opacity-0 transition-opacity group-data-[active]:opacity-100" />
                           </Link>
                         </li>
                       );
@@ -186,7 +186,7 @@ export function ServicesMegaMenu({ label, href, pathname }: { label: string; hre
                     className="min-w-0"
                   >
                     <p className="text-xs font-medium uppercase tracking-[0.12em] text-accent-text">Categoría</p>
-                    <p className="mt-1 font-display text-2xl font-bold text-heading">{activeCategory.label}</p>
+                    <p className="mt-1 font-display text-2xl font-bold text-title">{activeCategory.label}</p>
                     <p className="mt-2 max-w-prose text-sm leading-relaxed text-text">{activeCategory.seo.intro}</p>
                     <ul className="mt-6 grid gap-2 sm:grid-cols-2">
                       {activeServices.map((s) => {
@@ -200,11 +200,11 @@ export function ServicesMegaMenu({ label, href, pathname }: { label: string; hre
                               aria-current={pathname === path ? "page" : undefined}
                               className="group flex items-start gap-3 rounded-xl p-3 transition-colors hover:bg-surface aria-[current=page]:bg-surface-soft"
                             >
-                              <span className="grid size-9 shrink-0 place-items-center rounded-lg bg-surface-soft text-primary transition-colors group-hover:bg-primary group-hover:text-text-inverse">
+                              <span className="grid size-9 shrink-0 place-items-center rounded-lg bg-surface-soft text-primary-text transition-colors group-hover:bg-primary group-hover:text-text-inverse">
                                 <Icon className="size-5" />
                               </span>
                               <span className="min-w-0">
-                                <span className="block text-sm font-semibold text-heading group-hover:text-primary">{s.name}</span>
+                                <span className="block text-sm font-semibold text-heading group-hover:text-primary-text">{s.name}</span>
                                 <span className="mt-0.5 line-clamp-2 text-xs text-text-muted">{s.description}</span>
                               </span>
                             </Link>
@@ -242,7 +242,7 @@ export function ServicesMegaMenu({ label, href, pathname }: { label: string; hre
                     <span aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-azul-950/80 via-azul-950/10 to-transparent" />
                     <span className="absolute inset-x-0 bottom-0 flex items-center justify-between gap-3 p-5 text-text-inverse">
                       <span className="font-display text-lg font-semibold">Ver {activeCategory.label}</span>
-                      <span className="grid size-9 place-items-center rounded-full bg-bg text-primary transition-transform group-hover:translate-x-1">
+                      <span className="grid size-9 place-items-center rounded-full bg-bg text-primary-text transition-transform group-hover:translate-x-1">
                         <ArrowRightIcon className="size-4" />
                       </span>
                     </span>
@@ -257,7 +257,7 @@ export function ServicesMegaMenu({ label, href, pathname }: { label: string; hre
                       href={whatsappUrl(defaultWhatsappMessage)}
                       target="_blank"
                       rel="noopener"
-                      className="font-semibold text-primary underline decoration-accent decoration-2 underline-offset-4"
+                      className="font-semibold text-primary-text underline decoration-accent decoration-2 underline-offset-4"
                     >
                       Agenda una evaluación
                     </a>
@@ -265,7 +265,7 @@ export function ServicesMegaMenu({ label, href, pathname }: { label: string; hre
                   <Link
                     href={href}
                     onClick={close}
-                    className="inline-flex shrink-0 items-center gap-2 font-semibold text-primary hover:underline"
+                    className="inline-flex shrink-0 items-center gap-2 font-semibold text-primary-text hover:underline"
                   >
                     Ver todos los servicios
                     <ArrowRightIcon className="size-4" />

@@ -10,7 +10,7 @@ type InfoCard = {
   body: ReactNode;
 };
 
-const linkClass = "font-semibold text-primary underline decoration-accent decoration-2 underline-offset-4 hover:text-primary-hover";
+const linkClass = "font-semibold text-primary-text underline decoration-accent decoration-2 underline-offset-4 hover:text-celeste-800";
 
 const cards: InfoCard[] = [
   {

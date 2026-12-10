@@ -217,7 +217,7 @@ async function ServiceContent({ params }: PageProps) {
               {doc ? doc.lead : service.details.summary}
             </p>
             <p className="mt-5 text-pretty leading-relaxed text-text">
-              <span className="font-semibold text-primary">Ideal para: </span>
+              <span className="font-semibold text-primary-text">Ideal para: </span>
               {doc ? doc.idealFor : service.details.idealFor}
             </p>
             <div className="mt-6">
@@ -320,11 +320,11 @@ async function ServiceContent({ params }: PageProps) {
           )}
 
           <details className="mt-12 text-sm text-text">
-            <summary className="cursor-pointer font-semibold text-primary">Referencias</summary>
+            <summary className="cursor-pointer font-semibold text-primary-text">Referencias</summary>
             <ul className="mt-3 grid gap-2">
               {content.sources.map((source) => (
                 <li key={source.url} className="min-w-0 break-words">
-                  <a href={source.url} target="_blank" rel="noopener" className="underline underline-offset-4 hover:text-primary">
+                  <a href={source.url} target="_blank" rel="noopener" className="underline underline-offset-4 hover:text-primary-text">
                     {source.label}
                   </a>
                 </li>

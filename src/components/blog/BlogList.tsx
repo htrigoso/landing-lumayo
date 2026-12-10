@@ -78,7 +78,7 @@ export function BlogList({
               href={f.href}
               aria-current={f.active ? "page" : undefined}
               className={`flex min-h-11 cursor-pointer items-center gap-2 whitespace-nowrap rounded-full border px-4 text-sm font-semibold transition-colors duration-300 motion-reduce:transition-none ${
-                f.active ? "border-primary bg-primary text-text-inverse" : "border-border bg-white text-primary hover:border-accent-strong"
+                f.active ? "border-primary bg-primary text-text-inverse" : "border-border bg-white text-primary-text hover:border-accent-strong"
               }`}
             >
               {f.label}

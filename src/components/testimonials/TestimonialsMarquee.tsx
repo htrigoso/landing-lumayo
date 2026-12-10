@@ -233,7 +233,7 @@ export function TestimonialsMarquee({ items }: { items: Testimonial[] }) {
           type="button"
           onClick={() => setPaused((p) => !p)}
           aria-pressed={paused}
-          className="inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-full border border-border-input bg-bg px-4 text-sm font-semibold text-primary transition hover:border-primary"
+          className="inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-full border border-border-input bg-bg px-4 text-sm font-semibold text-primary-text transition hover:border-primary"
         >
           {paused ? (
             <svg viewBox="0 0 24 24" className="size-4" fill="currentColor" aria-hidden="true">

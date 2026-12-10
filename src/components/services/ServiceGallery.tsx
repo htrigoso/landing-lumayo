@@ -49,7 +49,7 @@ export function ServiceGallery({ cases, placeholder, aiGenerated = false, servic
                   />
                   <span
                     className={`absolute bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap inline-flex items-center rounded-full px-2.5 py-1 text-xs font-semibold sm:px-3.5 sm:py-1.5 sm:text-sm ${
-                      main ? "bg-primary text-text-inverse" : "bg-white/95 text-primary"
+                      main ? "bg-primary text-text-inverse" : "bg-white/95 text-primary-text"
                     }`}
                   >
                     {label}

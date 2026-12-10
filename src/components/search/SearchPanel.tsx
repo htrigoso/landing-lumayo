@@ -309,7 +309,7 @@ export function SearchPanel({ onClose, returnFocusTo }: SearchPanelProps) {
       <div className="border-b border-border">
         <div className="container-page flex items-center gap-2 py-3 sm:gap-3 sm:py-4">
           <form role="search" onSubmit={(event) => event.preventDefault()} className="relative flex-1">
-            <SearchIcon aria-hidden="true" className="pointer-events-none absolute left-3 top-1/2 size-5 -translate-y-1/2 text-primary sm:left-4" />
+            <SearchIcon aria-hidden="true" className="pointer-events-none absolute left-3 top-1/2 size-5 -translate-y-1/2 text-primary-text sm:left-4" />
             <input
               ref={inputRef}
               type="search"
@@ -335,7 +335,7 @@ export function SearchPanel({ onClose, returnFocusTo }: SearchPanelProps) {
                 type="button"
                 onClick={() => applyQuery("")}
                 aria-label="Borrar búsqueda"
-                className="absolute right-2 top-1/2 grid size-9 -translate-y-1/2 cursor-pointer place-items-center rounded-full text-primary transition hover:bg-surface-soft"
+                className="absolute right-2 top-1/2 grid size-9 -translate-y-1/2 cursor-pointer place-items-center rounded-full text-primary-text transition hover:bg-surface-soft"
               >
                 <CloseIcon className="size-4" />
               </button>
@@ -344,7 +344,7 @@ export function SearchPanel({ onClose, returnFocusTo }: SearchPanelProps) {
           <button
             type="button"
             onClick={onClose}
-            className="shrink-0 cursor-pointer rounded-full px-2 py-2 text-sm font-semibold text-primary transition hover:bg-surface sm:px-3 sm:text-base"
+            className="shrink-0 cursor-pointer rounded-full px-2 py-2 text-sm font-semibold text-primary-text transition hover:bg-surface sm:px-3 sm:text-base"
           >
             Cancelar
           </button>
@@ -389,7 +389,7 @@ export function SearchPanel({ onClose, returnFocusTo }: SearchPanelProps) {
                   <button
                     type="button"
                     onClick={clearIntent}
-                    className="cursor-pointer rounded-full px-3 py-1.5 text-sm font-semibold text-primary transition hover:bg-surface"
+                    className="cursor-pointer rounded-full px-3 py-1.5 text-sm font-semibold text-primary-text transition hover:bg-surface"
                   >
                     Limpiar
                   </button>
@@ -407,7 +407,7 @@ export function SearchPanel({ onClose, returnFocusTo }: SearchPanelProps) {
                       <button
                         type="button"
                         onClick={forgetRecent}
-                        className="cursor-pointer rounded-full px-3 py-1.5 text-sm font-semibold text-primary transition hover:bg-surface"
+                        className="cursor-pointer rounded-full px-3 py-1.5 text-sm font-semibold text-primary-text transition hover:bg-surface"
                       >
                         Borrar
                       </button>
@@ -418,7 +418,7 @@ export function SearchPanel({ onClose, returnFocusTo }: SearchPanelProps) {
                           <button
                             type="button"
                             onClick={() => applyRecent(value)}
-                            className="flex min-h-12 w-full cursor-pointer items-center gap-3 rounded-xl px-2 text-left text-text transition hover:bg-surface-soft hover:text-primary"
+                            className="flex min-h-12 w-full cursor-pointer items-center gap-3 rounded-xl px-2 text-left text-text transition hover:bg-surface-soft hover:text-primary-text"
                           >
                             <ClockIcon aria-hidden="true" className="size-4 shrink-0 text-text-muted" />
                             <span className="truncate">{value}</span>
@@ -463,7 +463,7 @@ export function SearchPanel({ onClose, returnFocusTo }: SearchPanelProps) {
                     <button
                       type="button"
                       onClick={() => applyQuery(suggestion)}
-                      className="cursor-pointer font-bold text-primary underline decoration-accent-strong underline-offset-4 hover:text-primary-hover"
+                      className="cursor-pointer font-bold text-primary-text underline decoration-accent-strong underline-offset-4 hover:text-celeste-800"
                     >
                       {suggestion}
                     </button>

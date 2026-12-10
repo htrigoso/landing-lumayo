@@ -37,16 +37,16 @@ export function PageHeader({ title, emphasis, description, crumbs, accent = fals
                 return (
                   <li key={c.label} className="flex items-center gap-2">
                     {last || !c.href ? (
-                      <span aria-current={last ? "page" : undefined} className={last ? "text-primary" : undefined}>
+                      <span aria-current={last ? "page" : undefined} className={last ? "text-primary-text" : undefined}>
                         {c.label}
                       </span>
                     ) : (
-                      <Link href={c.href} className="rounded-sm underline-offset-4 transition-colors hover:text-primary hover:underline">
+                      <Link href={c.href} className="rounded-sm underline-offset-4 transition-colors hover:text-primary-text hover:underline">
                         {c.label}
                       </Link>
                     )}
                     {!last && (
-                      <span aria-hidden="true" className="text-primary/30">
+                      <span aria-hidden="true" className="text-primary-text/30">
                         /
                       </span>
                     )}
@@ -58,7 +58,7 @@ export function PageHeader({ title, emphasis, description, crumbs, accent = fals
 
           <h1
             id="page-title"
-            className="mx-auto mt-4 max-w-3xl font-display text-[2.75rem] font-normal leading-[0.98] tracking-[-0.045em] text-title sm:text-6xl lg:text-[3.5rem]"
+            className="mx-auto mt-4 max-w-3xl font-display text-[2.75rem] font-normal leading-[0.98] tracking-[-0.045em] text-title-h1 sm:text-6xl lg:text-[3.5rem]"
           >
             {title}
             {emphasis ? <> <strong className="font-extrabold">{emphasis}</strong></> : null}

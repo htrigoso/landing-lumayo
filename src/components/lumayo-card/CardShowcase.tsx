@@ -40,7 +40,7 @@ export function CardShowcase({ classic, gold }: { classic: Faces; gold: Faces })
                 aria-pressed={active}
                 onClick={() => setVariant(option.value)}
                 className={`relative min-h-11 rounded-full px-5 text-sm font-semibold transition-colors duration-300 motion-reduce:transition-none focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus ${
-                  active ? "text-white" : "text-primary hover:bg-surface-mint/70"
+                  active ? "text-white" : "text-primary-text hover:bg-surface-mint/70"
                 }`}
               >
                 {active && (

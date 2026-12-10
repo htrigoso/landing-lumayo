@@ -109,7 +109,7 @@
    * Qué usar para qué:
    *  - Fondos: bg (blanco), surface (celeste-50), surface-soft (celeste-100),
    *    surface-mint (turquesa-100), surface-inverse (celeste-600), surface-deep (celeste-900).
-   *  - Acción principal: primary (#00A3D6, celeste-600), hover celeste-700, active celeste-800.
+   *  - Acción principal: primary (#00C1FD, celeste-500), hover celeste-600, active celeste-700. Texto: primary-text (celeste-700).
    *  - Acento decorativo sin texto: accent (turquesa-300). Acento con texto blanco grande: accent-strong (turquesa-600).
    *    Texto o iconos de acento sobre claro: accent-text (turquesa-700).
    *  - Títulos: heading (celeste-900). Cuerpo: text (#24343B). Metadatos y ayudas: text-muted (neutral-600).
@@ -128,7 +128,8 @@
   /* Footer band: celeste-700 (#007A9E). White text only (4.91:1); celeste-100 would fail. */
   --color-surface-footer: var(--color-celeste-700);
   /* Main page titles (h1) on light backgrounds: celeste-700 #007A9E (4.91:1 on white) */
-  --color-title: var(--color-celeste-700);
+  --color-title: var(--color-celeste-600); /* section h2 (#00A3D6) */
+  --color-title-h1: var(--color-celeste-600); /* page h1 (#00A3D6) */
   /* Turquesa section backgrounds: full accent and its soft tint */
   --color-surface-accent: var(--color-turquesa-300);
   /* Brand Book 2026 V2: pale celeste panel (web mockup hero / booking band) */
@@ -137,9 +138,11 @@
   /* Text and icons placed on Turquesa surfaces */
   --color-on-accent: var(--color-celeste-900);
 
-  --color-primary: var(--color-celeste-600);
-  --color-primary-hover: var(--color-celeste-700);
-  --color-primary-active: var(--color-celeste-800);
+  --color-primary: var(--color-celeste-500);
+  --color-primary-hover: var(--color-celeste-600);
+  --color-primary-active: var(--color-celeste-700);
+  /* #00C1FD is too light for text (2.09:1 on white): primary-coloured text uses celeste-700 (4.91:1). */
+  --color-primary-text: var(--color-celeste-700);
   --color-accent: var(--color-turquesa-300);
   --color-accent-strong: var(--color-turquesa-600);
   --color-accent-text: var(--color-turquesa-700);
@@ -391,13 +394,13 @@ select {
     flex: none;
   }
   /*
-   * Primary CTA (WhatsApp / booking). Fill #00A3D6, white text.
-   * INTENTIONAL BRAND EXCEPTION: white on #00A3D6 is 2.91:1, below WCAG AA (4.5:1). The client
-   * chose it knowingly. Weight stays 500 per the Brand Book. Hover celeste-700, active celeste-800.
+   * Primary CTA (WhatsApp / booking). Fill #00C1FD, white text.
+   * INTENTIONAL BRAND EXCEPTION: white on #00C1FD is 2.09:1, below WCAG AA (4.5:1). The client
+   * chose it knowingly. Hover celeste-600, active celeste-700.
    */
   .btn-wa,
   .btn-navy {
-    --fill: var(--color-primary-hover); /* Celeste 700 */
+    --fill: var(--color-primary-hover); /* Celeste 600 */
     --fill-soft: color-mix(in srgb, var(--color-aqua-400) 55%, transparent); /* Turquesa 400 */
     background: var(--color-primary);
     color: var(--color-text-inverse);
@@ -412,7 +415,7 @@ select {
     --fill: var(--color-surface-soft); /* Bruma */
     --fill-soft: color-mix(in srgb, var(--color-aqua-300) 60%, transparent); /* Agua */
     background: var(--color-bg);
-    color: var(--color-primary);
+    color: var(--color-primary-text);
     box-shadow: 0 10px 24px -10px color-mix(in srgb, var(--color-azul-950) 60%, transparent);
   }
   /* Secondary CTA on dark backgrounds */
@@ -430,7 +433,7 @@ select {
     --fill: var(--color-surface-soft); /* Bruma */
     --fill-soft: color-mix(in srgb, var(--color-aqua-300) 50%, transparent); /* Agua */
     background: var(--color-bg);
-    color: var(--color-primary);
+    color: var(--color-primary-text);
     border: 1.5px solid var(--color-azul-200);
   }
   .btn-outline:hover {
@@ -445,7 +448,7 @@ select {
     padding: 0.4rem 0.85rem;
     border-radius: 999px;
     background: var(--color-surface-soft);
-    color: var(--color-primary);
+    color: var(--color-primary-text);
     font-size: 0.72rem;
     font-weight: 500;
     letter-spacing: 0.12em;

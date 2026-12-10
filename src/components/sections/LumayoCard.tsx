@@ -39,7 +39,7 @@ export function LumayoCard() {
           </Reveal>
 
           <Reveal>
-            <p className="flex items-center gap-3 text-sm font-medium text-primary">
+            <p className="flex items-center gap-3 text-sm font-medium text-primary-text">
               <span aria-hidden="true" className="h-px w-8 bg-primary/40" />
               Protección odontológica
             </p>
@@ -53,7 +53,7 @@ export function LumayoCard() {
 
             <ul className="mt-5 flex flex-wrap gap-2">
               {lumayoCard.formats.map((f) => (
-                <li key={f} className="inline-flex items-center gap-2 rounded-full border border-border bg-white px-3 py-1.5 text-xs font-semibold text-primary sm:text-sm">
+                <li key={f} className="inline-flex items-center gap-2 rounded-full border border-border bg-white px-3 py-1.5 text-xs font-semibold text-primary-text sm:text-sm">
                   <CheckIcon className="size-4 text-accent-text" />
                   {f}
                 </li>
@@ -108,11 +108,11 @@ export function LumayoCard() {
                     <div className="grid size-12 place-items-center rounded-2xl bg-aqua-100 text-aqua-700">
                       <Icon className="size-6" />
                     </div>
-                    <p className="mt-6 font-display text-6xl font-extrabold leading-none tracking-[-0.04em] text-primary">
+                    <p className="mt-6 font-display text-6xl font-extrabold leading-none tracking-[-0.04em] text-primary-text">
                       {tier.percent}
                       <span className="ml-2 align-middle text-base font-semibold uppercase tracking-[0.12em] text-accent-text">de descuento</span>
                     </p>
-                    <h3 className="mt-5 text-lg font-bold text-primary">{tier.title}</h3>
+                    <h3 className="mt-5 text-lg font-bold text-primary-text">{tier.title}</h3>
                     <ul className="mt-4 space-y-3">
                       {tier.items.map((item) => (
                         <li key={item} className="flex gap-3 text-base leading-relaxed text-text">
@@ -162,7 +162,7 @@ export function LumayoCard() {
                   </span>
                   <div className="md:mt-2">
                     <Icon className="size-6 text-accent-text md:mx-auto" />
-                    <h3 className="mt-3 text-lg font-bold text-primary">{step.title}</h3>
+                    <h3 className="mt-3 text-lg font-bold text-primary-text">{step.title}</h3>
                     <p className="mt-2 text-base leading-relaxed text-text">{step.description}</p>
                   </div>
                 </li>

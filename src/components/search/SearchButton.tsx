@@ -66,7 +66,7 @@ export function SearchButton() {
     <>
       <button
         {...triggerProps}
-        className="hidden h-11 cursor-pointer items-center gap-2 rounded-full bg-surface px-4 text-sm font-semibold text-primary transition hover:bg-surface-soft lg:inline-flex"
+        className="hidden h-11 cursor-pointer items-center gap-2 rounded-full bg-surface px-4 text-sm font-semibold text-primary-text transition hover:bg-surface-soft lg:inline-flex"
       >
         <SearchIcon className="size-4" />
         Buscar
@@ -74,7 +74,7 @@ export function SearchButton() {
       <button
         {...triggerProps}
         aria-label="Buscar servicios"
-        className="inline-flex size-11 cursor-pointer items-center justify-center rounded-full text-primary hover:bg-surface lg:hidden"
+        className="inline-flex size-11 cursor-pointer items-center justify-center rounded-full text-primary-text hover:bg-surface lg:hidden"
       >
         <SearchIcon className="size-5" />
       </button>

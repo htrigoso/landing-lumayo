@@ -36,8 +36,8 @@ const aiFiles: readonly { path: string; label: string; description: string }[] =
   { path: "/security.txt", label: "security.txt", description: "Contacto de seguridad (RFC 9116)." },
 ];
 
-const factClass = "text-sm font-medium uppercase tracking-[0.12em] text-primary";
-const linkClass = "font-medium text-primary underline underline-offset-4 hover:text-azul-900";
+const factClass = "text-sm font-medium uppercase tracking-[0.12em] text-primary-text";
+const linkClass = "font-medium text-primary-text underline underline-offset-4 hover:text-azul-900";
 
 /** Lightweight hub for AI assistants and people who want the clinic's facts in one place. Not in the header nav. */
 export default function AiHubPage() {

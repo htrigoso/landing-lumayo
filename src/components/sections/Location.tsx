@@ -14,7 +14,7 @@ export function Location({ number, surface = "white" }: { number: string; surfac
       <SectionBackdrop lines="bl" glow="tr" surface={surface} />
       <div className="container-page grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-14">
         <Reveal>
-          <p className="flex items-center gap-3 text-sm font-medium tabular-nums text-primary">
+          <p className="flex items-center gap-3 text-sm font-medium tabular-nums text-primary-text">
             {number}
             <span aria-hidden="true" className="h-px w-8 bg-primary" />
             Ubicación
@@ -35,7 +35,7 @@ export function Location({ number, surface = "white" }: { number: string; surfac
                   href={site.mapsUrl}
                   target="_blank"
                   rel="noopener"
-                  className="mt-1 inline-flex min-h-11 items-center gap-1.5 font-semibold text-accent-text hover:text-primary"
+                  className="mt-1 inline-flex min-h-11 items-center gap-1.5 font-semibold text-accent-text hover:text-primary-text"
                 >
                   Cómo llegar <ArrowRightIcon className="size-4" />
                 </a>

@@ -55,7 +55,7 @@ export function ContactForm() {
   };
 
   const showError = (field: keyof Errors) => touched[field] && errors[field];
-  const labelClass = "mb-1 block text-sm font-semibold text-primary";
+  const labelClass = "mb-1 block text-sm font-semibold text-primary-text";
 
   return (
     <form noValidate onSubmit={onSubmit} aria-label="Formulario de contacto" className="space-y-4">
@@ -128,7 +128,7 @@ export function ContactForm() {
             strokeWidth="2"
             strokeLinecap="round"
             strokeLinejoin="round"
-            className="pointer-events-none absolute right-4 top-1/2 size-4 -translate-y-1/2 text-primary"
+            className="pointer-events-none absolute right-4 top-1/2 size-4 -translate-y-1/2 text-primary-text"
           >
             <path d="m6 9 6 6 6-6" />
           </svg>
@@ -172,7 +172,7 @@ export function ContactForm() {
               initial={{ opacity: 0, y: 6 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0 }}
-              className="flex items-start gap-2 rounded-xl bg-surface px-3 py-2 text-sm text-primary"
+              className="flex items-start gap-2 rounded-xl bg-surface px-3 py-2 text-sm text-primary-text"
             >
               <CheckIcon className="mt-0.5 size-4 shrink-0 text-accent-text" />
               Abrimos WhatsApp con tu mensaje. Solo presiona enviar y te responderemos pronto.

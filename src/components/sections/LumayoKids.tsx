@@ -83,7 +83,7 @@ export function LumayoKids() {
 
         <div className="container-page grid grid-cols-[minmax(0,1fr)] gap-14 lg:grid-cols-2 lg:items-center lg:gap-20">
           <Reveal className="min-w-0">
-            <p className="flex items-center gap-3 text-sm font-medium text-primary">
+            <p className="flex items-center gap-3 text-sm font-medium text-primary-text">
               <span aria-hidden="true" className="h-px w-8 bg-primary/40" />
               Para los más pequeños
             </p>
@@ -95,7 +95,7 @@ export function LumayoKids() {
               {lumayoKids.trustChips.map((chip) => (
                 <li
                   key={chip}
-                  className="inline-flex items-center gap-2 rounded-full bg-surface-mint/70 px-4 py-2 text-sm font-semibold text-primary"
+                  className="inline-flex items-center gap-2 rounded-full bg-surface-mint/70 px-4 py-2 text-sm font-semibold text-primary-text"
                 >
                   <CheckIcon className="size-4 text-accent-text" />
                   {chip}
@@ -165,7 +165,7 @@ export function LumayoKids() {
           <Reveal>
             <div className="rounded-[2rem] border border-primary/20 p-2">
               <div className="rounded-[1.5rem] border border-primary/10 bg-white p-6 sm:p-10">
-                <h3 id="comodidad-title" className="font-display text-2xl font-extrabold text-primary">
+                <h3 id="comodidad-title" className="font-display text-2xl font-extrabold text-primary-text">
                   {lumayoKids.comfort.title}
                 </h3>
                 <ul className="mt-8 grid grid-cols-[minmax(0,1fr)] gap-4 md:grid-cols-2">
@@ -229,10 +229,10 @@ export function LumayoKids() {
                     ) : null}
                   </div>
                   <div className="flex flex-1 flex-col p-6">
-                    <h3 className="text-lg font-bold text-primary">{item.name}</h3>
+                    <h3 className="text-lg font-bold text-primary-text">{item.name}</h3>
                     <p className="mt-2 text-base leading-relaxed text-text">{item.description}</p>
                     <p className="mt-4 text-sm leading-relaxed text-text">
-                      <span className="font-semibold text-primary">Ideal para: </span>
+                      <span className="font-semibold text-primary-text">Ideal para: </span>
                       {item.idealFor}
                     </p>
                   </div>

@@ -27,7 +27,7 @@ export function SectionHeading({ number, label, id, title, description, tone = "
       <div>
         <p
           className={`flex items-center gap-3 text-sm font-medium tabular-nums ${
-            dark ? "text-text-inverse-muted" : accent ? "text-azul-900" : "text-primary"
+            dark ? "text-text-inverse-muted" : accent ? "text-azul-900" : "text-primary-text"
           }`}
         >
           {number && (

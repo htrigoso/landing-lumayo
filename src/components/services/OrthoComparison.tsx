@@ -77,7 +77,7 @@ export function OrthoComparison() {
                 {orthoServices.map((service) => (
                   <tr key={service.id}>
                     <th scope="row" className="px-5 py-4 text-left font-semibold text-heading">
-                      <Link href={servicePath(service)} className="rounded-sm underline-offset-4 hover:text-primary hover:underline">
+                      <Link href={servicePath(service)} className="rounded-sm underline-offset-4 hover:text-primary-text hover:underline">
                         {service.name}
                       </Link>
                     </th>
@@ -110,7 +110,7 @@ export function OrthoComparison() {
 
           <p className="mt-4 text-sm text-text">
             ¿Dudas sobre tu caso?{" "}
-            <a href={whatsappUrl("Hola Lumayo, quisiera un presupuesto de brackets.")} target="_blank" rel="noopener" className="font-semibold text-primary underline-offset-4 hover:underline">
+            <a href={whatsappUrl("Hola Lumayo, quisiera un presupuesto de brackets.")} target="_blank" rel="noopener" className="font-semibold text-primary-text underline-offset-4 hover:underline">
               Escríbenos por WhatsApp
             </a>
             .
